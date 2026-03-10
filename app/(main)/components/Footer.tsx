@@ -1,38 +1,39 @@
 'use client';
 
+import Link from 'next/link';
 import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
 
 export default function Footer() {
   const productLinks = [
-    'College ERP',
-    'Pre-Primary Management',
-    'Salon Management',
-    'Hotel Management',
-    'Business ERP',
-    'Retail POS'
+    { name: 'College ERP', href: 'https://erp-template-six.vercel.app/', external: true },
+    { name: 'Pre-Primary Management', href: 'https://xpertance-pre-primary.vercel.app', external: true },
+    { name: 'Salon Management', href: 'https://trimsetgo.in', external: true },
+    { name: 'Hotel Management', href: 'https://qreats.in', external: true },
+    { name: 'Retail POS', href: 'https://xpertance-retail-pos.vercel.app/', external: true },
+    { name: 'HR Management', href: 'https://hr-payroll-smoky.vercel.app/', external: true }
   ];
 
   const companyLinks = [
-    'About Us',
-    'Careers',
-    'Press',
-    'News',
-    'Contact'
+    { name: 'About Us', href: '/about' },
+    { name: 'Careers', href: '/careers' },
+    { name: 'Press', href: '/press' },
+    { name: 'News', href: '/news' },
+    { name: 'Contact', href: '/contact' }
   ];
 
   const resourceLinks = [
-    'Blog',
-    'Help Center',
-    'Documentation',
-    'API Reference',
-    'Community'
+    { name: 'Blog', href: '/blog' },
+    { name: 'Help Center', href: '/help-center' },
+    { name: 'Documentation', href: '/documentation' },
+    { name: 'API Reference', href: '/api-reference' },
+    { name: 'Community', href: '/community' }
   ];
 
   const legalLinks = [
-    'Privacy Policy',
-    'Terms of Service',
-    'Cookie Policy',
-    'GDPR'
+    { name: 'Privacy Policy', href: '/privacy-policy' },
+    { name: 'Terms of Service', href: '/terms-of-service' },
+    { name: 'Cookie Policy', href: '/cookie-policy' },
+    { name: 'GDPR', href: '/gdpr' }
   ];
 
   return (
@@ -71,10 +72,16 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4">Products</h3>
             <ul className="space-y-2">
               {productLinks.map((link) => (
-                <li key={link}>
-                  <a href="#" className="hover:text-white transition-colors">
-                    {link}
-                  </a>
+                <li key={link.name}>
+                  {link.external ? (
+                    <a href={link.href} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                      {link.name}
+                    </a>
+                  ) : (
+                    <Link href={link.href} className="hover:text-white transition-colors">
+                      {link.name}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>
@@ -85,10 +92,10 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4">Company</h3>
             <ul className="space-y-2">
               {companyLinks.map((link) => (
-                <li key={link}>
-                  <a href="#" className="hover:text-white transition-colors">
-                    {link}
-                  </a>
+                <li key={link.name}>
+                  <Link href={link.href} className="hover:text-white transition-colors">
+                    {link.name}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -99,10 +106,10 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4">Resources</h3>
             <ul className="space-y-2">
               {resourceLinks.map((link) => (
-                <li key={link}>
-                  <a href="#" className="hover:text-white transition-colors">
-                    {link}
-                  </a>
+                <li key={link.name}>
+                  <Link href={link.href} className="hover:text-white transition-colors">
+                    {link.name}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -113,10 +120,10 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4">Legal</h3>
             <ul className="space-y-2">
               {legalLinks.map((link) => (
-                <li key={link}>
-                  <a href="#" className="hover:text-white transition-colors">
-                    {link}
-                  </a>
+                <li key={link.name}>
+                  <Link href={link.href} className="hover:text-white transition-colors">
+                    {link.name}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -129,28 +136,28 @@ export default function Footer() {
             <p className="text-gray-400 text-sm">
               © 2024 YourBrand. All rights reserved.
             </p>
-            
+
             <div className="flex items-center gap-4">
               <a
-                href="#"
+                href="https://facebook.com" target="_blank" rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-indigo-600 transition-colors"
               >
                 <Facebook className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://twitter.com" target="_blank" rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-indigo-600 transition-colors"
               >
                 <Twitter className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://instagram.com" target="_blank" rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-indigo-600 transition-colors"
               >
                 <Instagram className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-indigo-600 transition-colors"
               >
                 <Linkedin className="w-5 h-5" />

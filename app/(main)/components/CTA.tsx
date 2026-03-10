@@ -1,6 +1,7 @@
 'use client';
 
 import { ArrowRight, Mail } from 'lucide-react';
+import Link from 'next/link';
 
 export default function CTA() {
   return (
@@ -35,10 +36,10 @@ export default function CTA() {
                   className="w-full pl-12 pr-4 py-4 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none text-gray-900"
                 />
               </div>
-              <button className="px-8 py-4 bg-indigo-600 text-white rounded-xl hover:bg-indigo-700 transition-colors font-semibold flex items-center justify-center gap-2 whitespace-nowrap">
+              <Link href="/signup" className="px-8 py-4 bg-indigo-600 text-white rounded-xl hover:bg-indigo-700 transition-colors font-semibold flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer">
                 Get Started
                 <ArrowRight className="w-5 h-5" />
-              </button>
+              </Link>
             </div>
             <p className="text-sm text-gray-500 mt-4 text-center">
               Start your free trial today. No credit card required.
