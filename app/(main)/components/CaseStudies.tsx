@@ -2,6 +2,7 @@
 
 import { TrendingUp, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 export default function CaseStudies() {
   const caseStudies = [
@@ -44,10 +45,10 @@ export default function CaseStudies() {
                 See how businesses like yours achieve success with our solutions
               </p>
             </div>
-            <button className="mt-6 md:mt-0 px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition-colors font-semibold flex items-center gap-2">
+            <Link href="/case-studies" className="mt-6 md:mt-0 px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition-colors font-semibold flex items-center gap-2">
               View All
               <ArrowRight className="w-5 h-5" />
-            </button>
+            </Link>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -60,7 +61,7 @@ export default function CaseStudies() {
                     <TrendingUp className="w-8 h-8 text-white" />
                   </div>
                 </div>
-                
+
                 <div className="mt-auto">
                   <div className="text-6xl font-bold text-white mb-4">
                     +43%
@@ -71,10 +72,10 @@ export default function CaseStudies() {
                   <p className="text-white/90 text-lg mb-6">
                     ABC College implemented our ERP system and saw remarkable growth in just 6 months
                   </p>
-                  <button className="px-6 py-3 bg-white text-gray-900 rounded-lg hover:bg-gray-100 transition-colors font-semibold inline-flex items-center gap-2">
+                  <Link href="/case-studies" className="px-6 py-3 bg-white text-gray-900 rounded-lg hover:bg-gray-100 transition-colors font-semibold inline-flex items-center gap-2">
                     Read Case Study
                     <ArrowRight className="w-5 h-5" />
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -93,18 +94,18 @@ export default function CaseStudies() {
                     <TrendingUp className="w-5 h-5 text-indigo-600" />
                   </div>
                 </div>
-                
+
                 <h3 className="text-xl font-bold text-gray-900 mb-2">
                   {study.title}
                 </h3>
                 <p className="text-gray-600 mb-6">
                   {study.description}
                 </p>
-                
-                <button className="text-indigo-600 font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">
+
+                <Link href="/case-studies" className="text-indigo-600 font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">
                   Read More
                   <ArrowRight className="w-4 h-4" />
-                </button>
+                </Link>
               </div>
             ))}
           </div>

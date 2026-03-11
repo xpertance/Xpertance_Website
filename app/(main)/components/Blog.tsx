@@ -2,6 +2,7 @@
 
 import { Calendar, ArrowRight, Clock } from 'lucide-react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 export default function Blog() {
   const posts = [
@@ -66,10 +67,10 @@ export default function Blog() {
                 Stay updated with the latest trends and insights
               </p>
             </div>
-            <button className="mt-6 md:mt-0 px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition-colors font-semibold flex items-center gap-2">
+            <Link href="/blog" className="mt-6 md:mt-0 px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition-colors font-semibold flex items-center gap-2">
               Visit Our Blog
               <ArrowRight className="w-5 h-5" />
-            </button>
+            </Link>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -95,11 +96,11 @@ export default function Blog() {
                       {posts[0].readTime}
                     </div>
                   </div>
-                  
+
                   <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-indigo-600 transition-colors">
                     {posts[0].title}
                   </h3>
-                  
+
                   <p className="text-gray-600 mb-6">
                     {posts[0].excerpt}
                   </p>
@@ -112,11 +113,11 @@ export default function Blog() {
                         <div className="text-sm text-gray-500">Author</div>
                       </div>
                     </div>
-                    
-                    <button className="text-indigo-600 font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">
+
+                    <Link href="/blog" className="text-indigo-600 font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">
                       Read Article
                       <ArrowRight className="w-4 h-4" />
-                    </button>
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -136,7 +137,7 @@ export default function Blog() {
                     </span>
                   </div>
                 </div>
-                
+
                 <div className="p-6">
                   <div className="flex items-center gap-4 text-sm text-gray-500 mb-3">
                     <div className="flex items-center gap-2">
@@ -148,21 +149,21 @@ export default function Blog() {
                       {post.readTime}
                     </div>
                   </div>
-                  
+
                   <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-indigo-600 transition-colors line-clamp-2">
                     {post.title}
                   </h3>
-                  
+
                   <p className="text-gray-600 mb-4 line-clamp-2">
                     {post.excerpt}
                   </p>
-                  
+
                   <div className="flex items-center justify-between pt-4 border-t border-gray-100">
                     <div className="text-sm font-medium text-gray-700">{post.author}</div>
-                    <button className="text-indigo-600 font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">
+                    <Link href="/blog" className="text-indigo-600 font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">
                       Read
                       <ArrowRight className="w-4 h-4" />
-                    </button>
+                    </Link>
                   </div>
                 </div>
               </div>

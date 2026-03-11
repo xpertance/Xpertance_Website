@@ -1,109 +1,13 @@
 'use client';
 
-import { ArrowRight,ChevronDown, Star, GraduationCap, Hotel, Scissors, Baby, Building2, ShoppingCart, TrendingUp, Zap } from 'lucide-react';
+import { ArrowRight, ChevronDown, Star, GraduationCap, Hotel, Scissors, Baby, Building2, ShoppingCart, TrendingUp, Zap } from 'lucide-react';
+import Navbar from './Navbar';
+import Link from 'next/link';
 
 export default function Hero() {
   return (
     <section className="relative bg-white min-h-screen flex flex-col">
-      {/* Navigation */}
-           <nav className="container mx-auto px-4 py-6 flex items-center justify-between">
-        {/* Logo */}
-        <div className="flex items-center gap-2">
-          <div className="w-8 h-8 bg-gradient-to-br from-indigo-600 to-purple-600 rounded-lg flex items-center justify-center">
-            <div className="w-4 h-4 bg-white rounded-sm"></div>
-          </div>
-          <span className="text-xl font-bold text-gray-900">Xpertance</span>
-        </div>
-
-        {/* Desktop Menu */}
-        <div className="hidden md:flex items-center space-x-8">
-          {/* Products Dropdown */}
-          <div className="relative group">
-            <button className="flex items-center gap-1 text-gray-600 hover:text-gray-900 font-medium">
-              Products
-              <ChevronDown className="w-4 h-4 group-hover:rotate-180 transition-transform" />
-            </button>
-
-            {/* Dropdown */}
-            <div className="absolute left-0 top-full mt-3 w-72 bg-white rounded-2xl shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
-              <div className="p-4 space-y-4">
-
-                {/* ERP */}
-                <div>
-                  <p className="text-xs font-semibold text-gray-400 uppercase mb-2">
-                    ERP Solutions
-                  </p>
-                  <a href="https://erp-template-six.vercel.app/" target="_blank"
-                    className="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-50 transition">
-                    <GraduationCap className="w-5 h-5 text-indigo-600" />
-                    <span className="text-sm font-medium text-gray-700">College ERP</span>
-                  </a>
-
-                  <a href="https://xpertance-pre-primary.vercel.app" target="_blank"
-                    className="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-50 transition">
-                    <Baby className="w-5 h-5 text-pink-600" />
-                    <span className="text-sm font-medium text-gray-700">Pre-Primary ERP</span>
-                  </a>
-                </div>
-
-                <div className="border-t border-gray-100"></div>
-
-                {/* Salon */}
-                <a href="https://trimsetgo.in" target="_blank"
-                  className="flex items-center gap-3 p-2 rounded-lg hover:bg-purple-50 transition">
-                  <Scissors className="w-5 h-5 text-purple-600" />
-                  <span className="text-sm font-medium text-gray-700">Salon Management</span>
-                </a>
-
-                {/* Restaurant / Hotel */}
-                <div>
-                  <p className="text-xs font-semibold text-gray-400 uppercase mb-2">
-                    Restaurant Management
-                  </p>
-                  <a href="https://qreats.in" target="_blank"
-                    className="flex items-center gap-3 p-2 rounded-lg hover:bg-emerald-50 transition">
-                    <Hotel className="w-5 h-5 text-emerald-600" />
-                    <span className="text-sm font-medium text-gray-700">Hotel Management</span>
-                  </a>
-                </div>
-
-                <div className="border-t border-gray-100"></div>
-
-                {/* POS */}
-                <a href="https://xpertance-retail-pos.vercel.app/" target="_blank"
-                  className="flex items-center gap-3 p-2 rounded-lg hover:bg-orange-50 transition">
-                  <ShoppingCart className="w-5 h-5 text-orange-600" />
-                  <span className="text-sm font-medium text-gray-700">Retail POS</span>
-                </a>
-
-              </div>
-            </div>
-          </div>
-
-          <a href="#pricing" className="text-gray-600 hover:text-gray-900 transition">
-            Pricing
-          </a>
-          <a href="#resources" className="text-gray-600 hover:text-gray-900 transition">
-            Resources
-          </a>
-          <a href="#about" className="text-gray-600 hover:text-gray-900 transition">
-            About Us
-          </a>
-          <a href="#contact" className="text-gray-600 hover:text-gray-900 transition">
-            Contact
-          </a>
-        </div>
-
-        {/* Auth Buttons */}
-        <div className="flex items-center gap-3">
-          <button className="px-5 py-2.5 text-gray-700 hover:text-gray-900 font-medium">
-            Log In
-          </button>
-          <button className="px-6 py-2.5 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition font-medium shadow-lg">
-            Sign Up
-          </button>
-        </div>
-      </nav>
+      <Navbar />
       {/* Hero Content */}
       <div className="container mx-auto px-4 flex-1 flex items-center">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center w-full max-w-7xl mx-auto py-12">
@@ -121,18 +25,18 @@ export default function Hero() {
             </h1>
 
             <p className="text-lg text-gray-600 leading-relaxed max-w-xl">
-              TechSolutions gives you tools to engage, and convert without the chaos. 
+              TechSolutions gives you tools to engage, and convert without the chaos.
               From automated operations to real-time insights across education, hospitality, and retail.
             </p>
 
             <div className="flex items-center gap-4">
-              <button className="px-8 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all font-semibold shadow-lg shadow-indigo-500/30">
+              <Link href="/signup" className="px-8 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all font-semibold shadow-lg shadow-indigo-500/30">
                 Get Started
-              </button>
-              <button className="px-8 py-4 text-gray-700 hover:text-gray-900 font-semibold flex items-center gap-2 group">
+              </Link>
+              <Link href="/contact" className="px-8 py-4 text-gray-700 hover:text-gray-900 font-semibold flex items-center gap-2 group">
                 Book a Demo
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </button>
+              </Link>
             </div>
 
             {/* Rating */}
