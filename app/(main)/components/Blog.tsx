@@ -1,7 +1,6 @@
 'use client';
 
 import { Calendar, ArrowRight, Clock } from 'lucide-react';
-import Image from 'next/image';
 import Link from 'next/link';
 
 export default function Blog() {
@@ -55,12 +54,12 @@ export default function Blog() {
   };
 
   return (
-    <section className="py-20 bg-gray-50">
+    <section className="py-12 bg-gray-50">
       <div className="container mx-auto px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="flex flex-col md:flex-row items-center justify-between mb-12">
+        <div className="max-w-5xl mx-auto">
+          <div className="flex flex-col md:flex-row items-center justify-between mb-8">
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              <h2 className="text-3xl font-bold text-gray-900 mb-3">
                 Our Latest Blog Posts
               </h2>
               <p className="text-lg text-gray-600">
@@ -73,19 +72,19 @@ export default function Blog() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Featured Post */}
             <div className="md:col-span-2 bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
               <div className="grid grid-cols-1 md:grid-cols-2">
-                <div className="bg-gradient-to-br from-blue-400 via-cyan-400 to-teal-400 h-64 md:h-auto relative overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+                <div className="bg-indigo-100 h-64 md:h-auto relative overflow-hidden">
+                  <div className="absolute inset-0 bg-black/10"></div>
                   <div className="absolute bottom-6 left-6">
                     <span className={`inline-block px-4 py-2 ${getCategoryColor('indigo')} rounded-full text-sm font-semibold`}>
                       Featured
                     </span>
                   </div>
                 </div>
-                <div className="p-8">
+                <div className="p-6">
                   <div className="flex items-center gap-4 text-sm text-gray-500 mb-4">
                     <div className="flex items-center gap-2">
                       <Calendar className="w-4 h-4" />
@@ -107,7 +106,7 @@ export default function Blog() {
 
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-full"></div>
+                      <div className="w-10 h-10 bg-indigo-500 rounded-full"></div>
                       <div>
                         <div className="font-semibold text-gray-900">{posts[0].author}</div>
                         <div className="text-sm text-gray-500">Author</div>
@@ -129,8 +128,8 @@ export default function Blog() {
                 key={index}
                 className="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group"
               >
-                <div className="bg-gradient-to-br from-gray-100 to-gray-200 h-48 relative overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+                <div className="bg-gray-100 h-40 relative overflow-hidden">
+                  <div className="absolute inset-0 bg-black/5"></div>
                   <div className="absolute top-6 left-6">
                     <span className={`inline-block px-4 py-2 ${getCategoryColor(post.color)} rounded-full text-sm font-semibold`}>
                       {post.category}
