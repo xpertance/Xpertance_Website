@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export default function CTA() {
   return (
-    <section className="py-12 bg-indigo-600 relative overflow-hidden">
+    <section className="py-10 bg-indigo-600 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0" style={{
@@ -26,7 +26,7 @@ export default function CTA() {
           </div>
 
           {/* Email Subscription Form */}
-          <div className="bg-white rounded-2xl p-6 shadow-xl max-w-2xl mx-auto">
+          <div className="bg-white rounded-2xl p-4 shadow-xl max-w-2xl mx-auto">
             <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex-1 relative">
                 <Mail className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" />
@@ -47,7 +47,7 @@ export default function CTA() {
           </div>
 
           {/* Trust Badges */}
-          <div className="mt-12 flex flex-wrap items-center justify-center gap-8">
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-6">
             <div className="text-white/80 text-sm flex items-center gap-2">
               <div className="w-6 h-6 bg-white/20 rounded-full flex items-center justify-center">
                 <span className="text-xs">✓</span>

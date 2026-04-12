@@ -95,6 +95,10 @@ export default function Navbar() {
           </div>
         </div>
 
+        <Link href="/pricing" className="text-gray-600 hover:text-gray-900 transition font-medium">
+          Pricing
+        </Link>
+
         {/* Resources Dropdown */}
         <div className="relative group">
           <button className="flex items-center gap-1 text-gray-600 hover:text-gray-900 font-medium">

@@ -1,124 +1,147 @@
 'use client';
 
-import { ArrowRight, GraduationCap, Hotel, Building2, ShoppingCart, TrendingUp, Zap } from 'lucide-react';
+import { ArrowRight, GraduationCap, Hotel, Building2, ShoppingCart, TrendingUp, Zap, Settings } from 'lucide-react';
 import Navbar from './Navbar';
 import Link from 'next/link';
 
 export default function Hero() {
   return (
-    <section className="relative bg-white min-h-screen flex flex-col">
+    <section className="relative bg-white pb-12 overflow-hidden flex flex-col">
       <Navbar />
+      
       {/* Hero Content */}
-      <div className="container mx-auto px-4 flex-1 flex items-center">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center w-full max-w-5xl mx-auto py-10">
+      <div className="container mx-auto px-4 flex-1 flex items-center pt-12 pb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center w-full max-w-5xl mx-auto">
+          
           {/* Left Content */}
-          <div className="space-y-6">
-            <div className="inline-block">
-              <span className="text-sm font-semibold text-indigo-600 tracking-wider uppercase">
-                #1 BUSINESS MANAGEMENT SOLUTIONS
+          <div className="space-y-8 animate-fade-in">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100">
+              <span className="w-2 h-2 rounded-full bg-indigo-600 animate-pulse"></span>
+              <span className="text-xs font-bold text-indigo-600 tracking-wider uppercase">
+                #1 Business Management Platform
               </span>
             </div>
 
-            <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
-              Smarter Management<br />
-              Bigger <span className="text-indigo-600 italic">Impacts</span>
+            <h1 className="text-5xl lg:text-6xl font-extrabold text-gray-900 leading-[1.1] tracking-tight">
+              Manage Your Business <span className="text-indigo-600">Smarter.</span><br /> 
+              Scale Faster.
             </h1>
 
-            <p className="text-lg text-gray-600 leading-relaxed max-w-xl">
-              TechSolutions gives you tools to engage, and convert without the chaos.
-              From automated operations to real-time insights across education, hospitality, and retail.
+            <p className="text-xl text-gray-600 leading-relaxed max-w-2xl">
+              Streamline operations, track performance, and grow your business with powerful management tools designed for education, retail, hospitality, and more.
             </p>
 
-            <div className="flex items-center">
-              <Link href="/contact" className="px-6 py-3 text-gray-700 hover:text-gray-900 font-semibold flex items-center gap-2 group border border-gray-200 rounded-lg hover:border-gray-300">
+            <div className="flex flex-col sm:flex-row gap-4 pt-2">
+              <Link href="/signup" className="px-8 py-4 bg-linear-to-r from-indigo-600 to-purple-600 text-white rounded-xl font-bold hover:scale-105 transition-all shadow-lg shadow-indigo-200 text-center">
+                Get Started
+              </Link>
+              <Link href="/contact" className="px-8 py-4 bg-white text-gray-700 border-2 border-gray-100 rounded-xl font-bold hover:bg-gray-50 transition-all text-center flex items-center justify-center gap-2 group">
                 Book a Demo
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
 
-            <div className="rounded-xl border border-gray-100 bg-gray-50 p-4 max-w-xl">
-              <p className="text-sm text-gray-600">
-                Trusted by growing businesses across multiple industries.
+            <div className="flex items-center gap-3 pt-4">
+              <div className="flex -space-x-2">
+                {[1, 2, 3].map((i) => (
+                  <div key={i} className="w-8 h-8 rounded-full border-2 border-white bg-gray-200 flex items-center justify-center text-[10px] font-bold text-gray-600 overflow-hidden">
+                    <img src={`https://i.pravatar.cc/100?img=${i+10}`} alt="User" />
+                  </div>
+                ))}
+              </div>
+              <p className="text-sm font-medium text-gray-500">
+                Helping businesses streamline operations across <span className="text-gray-900 font-bold">education, retail, hospitality, and HR.</span>
               </p>
             </div>
           </div>
 
           {/* Right Content - Dashboard Preview */}
-          <div className="relative">
-            {/* Main Dashboard Card */}
-            <div className="relative bg-gray-50 rounded-3xl p-6 shadow-xl">
-              {/* Top Card - Creating Management Module */}
-              <div className="bg-white rounded-2xl p-4 mb-4 shadow-md relative overflow-hidden">
-                <div className="absolute top-4 right-4">
-                  <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
-                    <div className="w-4 h-4 bg-white rounded-sm"></div>
-                  </div>
-                </div>
-                <div className="flex items-center gap-4">
-                  <div className="w-16 h-16 bg-indigo-100 rounded-2xl"></div>
-                  <div>
-                    <div className="text-sm text-gray-700 mb-1">Building your management workspace</div>
-                    <div className="text-xs text-gray-500">Live setup in progress</div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-2 gap-4">
-                {/* Active Users Card */}
-                <div className="bg-white rounded-2xl p-4 shadow-md">
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="text-sm text-gray-500">Performance Overview</span>
-                    <div className="flex items-center gap-1 text-emerald-500 text-xs font-semibold">
-                      <TrendingUp className="w-3 h-3" />
-                      Live
+          <div className="relative lg:ml-auto lg:translate-x-8 animate-float-slow">
+            <div className="relative bg-gray-50 rounded-[2.5rem] p-4 shadow-2xl border border-white scale-110">
+              {/* Main App Content Mockup */}
+              <div className="bg-white rounded-[1.8rem] p-5 shadow-sm overflow-hidden min-h-[320px]">
+                {/* Header Profile */}
+                <div className="flex items-center justify-between mb-6">
+                  <div className="flex items-center gap-3">
+                    <div className="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center shadow-lg">
+                      <div className="w-5 h-5 bg-white rounded-md"></div>
+                    </div>
+                    <div>
+                      <div className="text-sm font-bold text-gray-900">Workspace</div>
+                      <div className="text-[10px] text-gray-400 font-medium uppercase tracking-widest">Live Setup</div>
                     </div>
                   </div>
-                  <div className="text-lg font-semibold text-gray-900 mb-1">Operational health is on track</div>
-                  <div className="text-xs text-gray-500">Monitor updates from a single dashboard</div>
-                </div>
-
-                {/* Performance Analytics Card */}
-                <div className="bg-white rounded-2xl p-4 shadow-md">
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="text-sm text-gray-500">Performance</span>
-                    <span className="text-xs font-medium text-indigo-600">Updated now</span>
-                  </div>
-                  <div className="rounded-xl bg-gray-50 p-4">
-                    <p className="text-sm text-gray-600">Track your business performance in the best way possible.</p>
+                  <div className="w-8 h-8 rounded-lg bg-gray-50 flex items-center justify-center">
+                    <Settings className="w-4 h-4 text-gray-400" />
                   </div>
                 </div>
+
+                {/* Stat Cards */}
+                <div className="grid grid-cols-2 gap-4 mb-6">
+                  <div className="bg-indigo-50/50 p-4 rounded-2xl border border-indigo-50">
+                    <div className="flex items-center gap-2 mb-2">
+                      <TrendingUp className="w-4 h-4 text-indigo-600" />
+                      <span className="text-[10px] font-bold text-indigo-600 uppercase">Growth</span>
+                    </div>
+                    <div className="text-2xl font-bold text-gray-900">+24%</div>
+                    <div className="text-[10px] text-gray-500">Vs last month</div>
+                  </div>
+                  <div className="bg-emerald-50/50 p-4 rounded-2xl border border-emerald-50">
+                    <div className="flex items-center gap-2 mb-2">
+                      <Zap className="w-4 h-4 text-emerald-600" />
+                      <span className="text-[10px] font-bold text-emerald-600 uppercase">Status</span>
+                    </div>
+                    <div className="text-2xl font-bold text-gray-900">Optimal</div>
+                    <div className="text-[10px] text-gray-500">Operational health</div>
+                  </div>
+                </div>
+
+                {/* Progress Card */}
+                <div className="p-4 bg-gray-50/50 rounded-2xl border border-gray-100">
+                  <div className="flex justify-between items-center mb-3">
+                    <span className="text-xs font-bold text-gray-700">Automation Health</span>
+                    <span className="text-xs font-bold text-indigo-600">88%</span>
+                  </div>
+                  <div className="w-full bg-gray-100 h-1.5 rounded-full overflow-hidden">
+                    <div className="bg-indigo-600 h-full w-[88%] rounded-full shadow-[0_0_8px_rgba(79,70,229,0.4)]"></div>
+                  </div>
+                </div>
               </div>
 
-              {/* Floating AI Integrated Badge */}
-              <div className="absolute -right-4 top-1/2 transform -translate-y-1/2 bg-indigo-600 text-white px-4 py-2 rounded-full shadow-lg flex items-center gap-2">
-                <Zap className="w-4 h-4 fill-white" />
-                <span className="text-sm font-semibold">AI Integrated</span>
-              </div>
             </div>
 
-            {/* Floating Icons on the Right */}
-            <div className="hidden xl:flex absolute -right-12 top-0 flex-col gap-4">
-              <div className="w-12 h-12 bg-white rounded-xl shadow-lg flex items-center justify-center hover:shadow-xl transition-shadow cursor-pointer">
-                <GraduationCap className="w-6 h-6 text-indigo-600" />
-              </div>
-              <div className="w-12 h-12 bg-white rounded-xl shadow-lg flex items-center justify-center hover:shadow-xl transition-shadow cursor-pointer">
-                <Building2 className="w-6 h-6 text-indigo-600" />
-              </div>
-              <div className="w-12 h-12 bg-white rounded-xl shadow-lg flex items-center justify-center hover:shadow-xl transition-shadow cursor-pointer">
-                <Hotel className="w-6 h-6 text-indigo-600" />
-              </div>
-              <div className="w-12 h-12 bg-indigo-100 rounded-xl shadow-lg flex items-center justify-center hover:shadow-xl transition-shadow cursor-pointer">
-                <Zap className="w-6 h-6 text-indigo-600" />
-              </div>
-            </div>
-
-            {/* Floating Payment Icon */}
-            <div className="hidden lg:flex absolute -bottom-8 -right-8 w-20 h-20 bg-indigo-600 rounded-full shadow-xl items-center justify-center">
-              <ShoppingCart className="w-10 h-10 text-white" />
-            </div>
+            {/* Background Glow */}
+            <div className="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-indigo-500/20 blur-[100px] rounded-full"></div>
           </div>
         </div>
       </div>
+
+      <style jsx global>{`
+        @keyframes float {
+          0%, 100% { transform: translateY(0); }
+          50% { transform: translateY(-12px); }
+        }
+        @keyframes floatSlow {
+          0%, 100% { transform: translateY(0) rotate(0deg); }
+          50% { transform: translateY(-8px) rotate(1deg); }
+        }
+        @keyframes fadeIn {
+          from { opacity: 0; transform: translateY(30px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-float {
+          animation: float 4s ease-in-out infinite;
+        }
+        .animate-float-delay {
+          animation: float 4s ease-in-out infinite 2s;
+        }
+        .animate-float-slow {
+          animation: floatSlow 6s ease-in-out infinite;
+        }
+        .animate-fade-in {
+          animation: fadeIn 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        }
+      `}</style>
     </section>
   );
-}
+}

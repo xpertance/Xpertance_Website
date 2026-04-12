@@ -46,7 +46,7 @@ export default function HowItWorks() {
   };
 
   return (
-    <section className="py-12 bg-gray-50 relative overflow-hidden">
+    <section className="py-10 bg-gray-50 relative overflow-hidden">
       {/* Background Decorative Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-20 -right-20 w-96 h-96 bg-indigo-200 rounded-full blur-3xl opacity-20"></div>

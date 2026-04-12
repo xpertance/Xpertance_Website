@@ -14,9 +14,9 @@ export default function Home() {
       <Products />
       <Features />
       <HowItWorks />
-      <CaseStudies />
-      <Blog />
-      <CTA />
+      {/* <CaseStudies /> */}
+      {/* <Blog /> */}
+      {/* <CTA /> */}
       <Footer />
     </main>
   );
