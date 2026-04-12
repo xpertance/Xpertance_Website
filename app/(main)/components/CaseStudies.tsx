@@ -1,75 +1,60 @@
 'use client';
 
 import { TrendingUp, ArrowRight } from 'lucide-react';
-import Image from 'next/image';
 import Link from 'next/link';
 
 export default function CaseStudies() {
   const caseStudies = [
     {
-      metric: '+43%',
-      title: 'Revenue Increase',
+      metric: 'Outcome',
+      title: 'Operational Improvement',
       description: 'ABC College saw a significant increase in operational efficiency',
-      image: 'gradient-1'
     },
     {
-      metric: '+27%',
-      title: 'Time Saved',
+      metric: 'Outcome',
+      title: 'Process Optimization',
       description: 'XYZ Salon reduced administrative work drastically',
-      image: 'gradient-2'
     },
     {
-      metric: '+90%',
-      title: 'Customer Satisfaction',
+      metric: 'Outcome',
+      title: 'Better Guest Experience',
       description: 'Hotel Paradise improved guest experience ratings',
-      image: 'gradient-3'
-    },
-    {
-      metric: '+81%',
-      title: 'Operational Efficiency',
-      description: 'Smart Retail chain streamlined their inventory management',
-      image: 'gradient-4'
     }
   ];
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-12 bg-white">
       <div className="container mx-auto px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="flex flex-col md:flex-row items-center justify-between mb-12">
+        <div className="max-w-5xl mx-auto">
+          <div className="mb-8 text-center">
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              <h2 className="text-3xl font-bold text-gray-900 mb-3">
                 Featured Case Studies
               </h2>
-              <p className="text-lg text-gray-600">
+              <p className="text-base text-gray-600">
                 See how businesses like yours achieve success with our solutions
               </p>
             </div>
-            <Link href="/case-studies" className="mt-6 md:mt-0 px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition-colors font-semibold flex items-center gap-2">
-              View All
-              <ArrowRight className="w-5 h-5" />
-            </Link>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {/* Featured Large Card */}
-            <div className="lg:row-span-2 bg-gradient-to-br from-amber-400 via-orange-500 to-pink-500 rounded-3xl p-8 relative overflow-hidden group">
-              <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+            <div className="lg:row-span-2 bg-gray-50 rounded-3xl p-6 relative overflow-hidden group border border-gray-100">
               <div className="relative h-full flex flex-col justify-between min-h-[500px]">
                 <div className="flex items-center justify-between">
-                  <div className="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center">
-                    <TrendingUp className="w-8 h-8 text-white" />
+                  <div className="w-14 h-14 bg-indigo-100 rounded-2xl flex items-center justify-center">
+                    <TrendingUp className="w-7 h-7 text-indigo-600" />
                   </div>
                 </div>
 
                 <div className="mt-auto">
-                  <div className="text-6xl font-bold text-white mb-4">
-                    +43%
+                  <div className="text-2xl font-semibold text-indigo-600 mb-3">
+                    Operational Improvement
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-2">
-                    Revenue Increase
+                  <h3 className="text-2xl font-bold text-gray-900 mb-2">
+                    Education Workflow Modernization
                   </h3>
-                  <p className="text-white/90 text-lg mb-6">
+                  <p className="text-gray-600 text-base mb-6">
                     ABC College implemented our ERP system and saw remarkable growth in just 6 months
                   </p>
                   <Link href="/case-studies" className="px-6 py-3 bg-white text-gray-900 rounded-lg hover:bg-gray-100 transition-colors font-semibold inline-flex items-center gap-2">
@@ -84,10 +69,10 @@ export default function CaseStudies() {
             {caseStudies.slice(1).map((study, index) => (
               <div
                 key={index}
-                className="bg-white rounded-2xl p-8 border-2 border-gray-100 hover:border-indigo-200 transition-all duration-300 group"
+                className="bg-white rounded-2xl p-4 border border-gray-100 hover:border-indigo-200 transition-all duration-300 group"
               >
-                <div className="flex items-start justify-between mb-6">
-                  <div className="text-4xl font-bold text-indigo-600">
+                <div className="flex items-start justify-between mb-4">
+                  <div className="text-xl font-semibold text-indigo-600">
                     {study.metric}
                   </div>
                   <div className="w-10 h-10 bg-indigo-50 rounded-xl flex items-center justify-center group-hover:bg-indigo-100 transition-colors">
@@ -98,7 +83,7 @@ export default function CaseStudies() {
                 <h3 className="text-xl font-bold text-gray-900 mb-2">
                   {study.title}
                 </h3>
-                <p className="text-gray-600 mb-6">
+                <p className="text-gray-600 mb-4">
                   {study.description}
                 </p>
 

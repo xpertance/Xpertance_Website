@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export default function CTA() {
   return (
-    <section className="py-20 bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-600 relative overflow-hidden">
+    <section className="py-12 bg-indigo-600 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0" style={{
@@ -16,17 +16,17 @@ export default function CTA() {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              Partially on or continue in the<br />particular principles
+          <div className="text-center mb-8">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+              Build better operations with confidence
             </h2>
-            <p className="text-xl text-indigo-100 mb-8">
-              Join thousands of businesses already using our platform to streamline their operations
+            <p className="text-lg text-indigo-100 mb-6">
+              Track your business performance in the best way possible.
             </p>
           </div>
 
           {/* Email Subscription Form */}
-          <div className="bg-white rounded-2xl p-8 shadow-2xl max-w-2xl mx-auto">
+          <div className="bg-white rounded-2xl p-6 shadow-xl max-w-2xl mx-auto">
             <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex-1 relative">
                 <Mail className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" />
@@ -36,13 +36,13 @@ export default function CTA() {
                   className="w-full pl-12 pr-4 py-4 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none text-gray-900"
                 />
               </div>
-              <Link href="/signup" className="px-8 py-4 bg-indigo-600 text-white rounded-xl hover:bg-indigo-700 transition-colors font-semibold flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer">
-                Get Started
+              <Link href="/contact" className="px-8 py-4 bg-linear-to-r from-indigo-600 to-purple-600 text-white rounded-xl hover:from-indigo-700 hover:to-purple-700 transition-colors font-semibold flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer">
+                Contact Us
                 <ArrowRight className="w-5 h-5" />
               </Link>
             </div>
             <p className="text-sm text-gray-500 mt-4 text-center">
-              Start your free trial today. No credit card required.
+              Let's talk about how we can help your business grow.
             </p>
           </div>
 

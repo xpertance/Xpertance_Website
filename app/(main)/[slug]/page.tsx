@@ -3,7 +3,6 @@ import Footer from '../components/Footer';
 
 // Define the content for the basic pages based on slug
 const pageDetails: Record<string, { title: string; desc: string }> = {
-    pricing: { title: 'Pricing', desc: 'Simple, transparent pricing for all business sizes.' },
     resources: { title: 'Resources', desc: 'Helpful resources, guides, and tools to grow your business.' },
     about: { title: 'About Us', desc: 'Learn more about Xpertance and our mission to simplify management.' },
     contact: { title: 'Contact Us', desc: 'Get in touch with our team for questions or support.' },
@@ -39,7 +38,7 @@ export default async function GenericPage({ params }: { params: Promise<{ slug: 
 
             <main className="flex-1">
                 {/* Dynamic Hero Section */}
-                <div className="bg-gradient-to-br from-indigo-50 to-purple-50 py-24 border-b border-gray-100">
+                <div className="bg-linear-to-br from-indigo-50 to-purple-50 py-24 border-b border-gray-100">
                     <div className="container mx-auto px-4 text-center">
                         <h1 className="text-5xl font-bold text-gray-900 mb-6">
                             {content.title}
@@ -50,13 +49,13 @@ export default async function GenericPage({ params }: { params: Promise<{ slug: 
 
                         {(slug === 'login' || slug === 'signup' || slug === 'contact') && (
                             <div className="mt-8 flex justify-center gap-4">
-                                <button className="px-8 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all font-semibold shadow-lg shadow-indigo-500/30">
+                                <button className="px-8 py-4 bg-linear-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all font-semibold shadow-lg shadow-indigo-500/30">
                                     {slug === 'contact' ? 'Send a Message' : slug === 'login' ? 'Log In to Dashboard' : 'Create Free Account'}
                                 </button>
                             </div>
                         )}
 
-                        {(slug === 'pricing' || slug === 'case-studies') && (
+                        {(slug === 'case-studies') && (
                             <div className="mt-8 flex justify-center gap-4">
                                 <button className="px-8 py-4 bg-white border border-gray-200 text-gray-700 rounded-lg hover:bg-gray-50 transition-all font-semibold shadow-sm">
                                     Talk to Sales

@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowRight, ChevronDown, Star, GraduationCap, Hotel, Scissors, Baby, Building2, ShoppingCart, TrendingUp, Zap } from 'lucide-react';
+import { ArrowRight, GraduationCap, Hotel, Building2, ShoppingCart, TrendingUp, Zap } from 'lucide-react';
 import Navbar from './Navbar';
 import Link from 'next/link';
 
@@ -10,16 +10,16 @@ export default function Hero() {
       <Navbar />
       {/* Hero Content */}
       <div className="container mx-auto px-4 flex-1 flex items-center">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center w-full max-w-7xl mx-auto py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center w-full max-w-5xl mx-auto py-10">
           {/* Left Content */}
-          <div className="space-y-8">
+          <div className="space-y-6">
             <div className="inline-block">
               <span className="text-sm font-semibold text-indigo-600 tracking-wider uppercase">
                 #1 BUSINESS MANAGEMENT SOLUTIONS
               </span>
             </div>
 
-            <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+            <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
               Smarter Management<br />
               Bigger <span className="text-indigo-600 italic">Impacts</span>
             </h1>
@@ -29,114 +29,68 @@ export default function Hero() {
               From automated operations to real-time insights across education, hospitality, and retail.
             </p>
 
-            <div className="flex items-center gap-4">
-              <Link href="/signup" className="px-8 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all font-semibold shadow-lg shadow-indigo-500/30">
-                Get Started
-              </Link>
-              <Link href="/contact" className="px-8 py-4 text-gray-700 hover:text-gray-900 font-semibold flex items-center gap-2 group">
+            <div className="flex items-center">
+              <Link href="/contact" className="px-6 py-3 text-gray-700 hover:text-gray-900 font-semibold flex items-center gap-2 group border border-gray-200 rounded-lg hover:border-gray-300">
                 Book a Demo
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
 
-            {/* Rating */}
-            <div className="flex items-center gap-4">
-              <div className="flex items-center">
-                <div className="flex -space-x-2">
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-purple-400 to-pink-400 border-2 border-white"></div>
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-400 to-cyan-400 border-2 border-white"></div>
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-indigo-400 to-purple-400 border-2 border-white"></div>
-                </div>
-              </div>
-              <div className="flex items-center gap-2">
-                <div className="flex items-center">
-                  <Star className="w-5 h-5 fill-yellow-400 text-yellow-400" />
-                </div>
-                <span className="text-gray-900 font-semibold">4.8</span>
-                <span className="text-gray-500">(150K)</span>
-              </div>
+            <div className="rounded-xl border border-gray-100 bg-gray-50 p-4 max-w-xl">
+              <p className="text-sm text-gray-600">
+                Trusted by growing businesses across multiple industries.
+              </p>
             </div>
           </div>
 
           {/* Right Content - Dashboard Preview */}
           <div className="relative">
             {/* Main Dashboard Card */}
-            <div className="relative bg-gradient-to-br from-indigo-50 to-purple-50 rounded-3xl p-8 shadow-2xl">
+            <div className="relative bg-gray-50 rounded-3xl p-6 shadow-xl">
               {/* Top Card - Creating Management Module */}
-              <div className="bg-white rounded-2xl p-6 mb-6 shadow-lg relative overflow-hidden">
+              <div className="bg-white rounded-2xl p-4 mb-4 shadow-md relative overflow-hidden">
                 <div className="absolute top-4 right-4">
-                  <div className="w-8 h-8 bg-gradient-to-br from-indigo-600 to-purple-600 rounded-lg flex items-center justify-center">
+                  <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
                     <div className="w-4 h-4 bg-white rounded-sm"></div>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">
-                  <div className="w-20 h-20 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl"></div>
+                  <div className="w-16 h-16 bg-indigo-100 rounded-2xl"></div>
                   <div>
-                    <div className="text-sm text-gray-500 mb-1">📊 Creating Management Module...</div>
-                    <div className="text-xs text-gray-400">In progress</div>
+                    <div className="text-sm text-gray-700 mb-1">Building your management workspace</div>
+                    <div className="text-xs text-gray-500">Live setup in progress</div>
                   </div>
                 </div>
               </div>
 
               <div className="grid grid-cols-2 gap-4">
                 {/* Active Users Card */}
-                <div className="bg-white rounded-2xl p-6 shadow-lg">
+                <div className="bg-white rounded-2xl p-4 shadow-md">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-sm text-gray-500">Active Users</span>
+                    <span className="text-sm text-gray-500">Performance Overview</span>
                     <div className="flex items-center gap-1 text-emerald-500 text-xs font-semibold">
                       <TrendingUp className="w-3 h-3" />
-                      +18.6%
+                      Live
                     </div>
                   </div>
-                  <div className="text-3xl font-bold text-gray-900 mb-1">125,536</div>
-                  <div className="text-xs text-gray-400">Since last week</div>
+                  <div className="text-lg font-semibold text-gray-900 mb-1">Operational health is on track</div>
+                  <div className="text-xs text-gray-500">Monitor updates from a single dashboard</div>
                 </div>
 
                 {/* Performance Analytics Card */}
-                <div className="bg-white rounded-2xl p-6 shadow-lg">
+                <div className="bg-white rounded-2xl p-4 shadow-md">
                   <div className="flex items-center justify-between mb-2">
                     <span className="text-sm text-gray-500">Performance</span>
-                    <div className="flex items-center gap-1 text-emerald-500 text-xs font-semibold">
-                      <TrendingUp className="w-3 h-3" />
-                      +20%
-                    </div>
+                    <span className="text-xs font-medium text-indigo-600">Updated now</span>
                   </div>
-                  <div className="relative w-24 h-24 mx-auto">
-                    <svg className="transform -rotate-90 w-24 h-24">
-                      <circle
-                        cx="48"
-                        cy="48"
-                        r="40"
-                        stroke="#f3f4f6"
-                        strokeWidth="8"
-                        fill="none"
-                      />
-                      <circle
-                        cx="48"
-                        cy="48"
-                        r="40"
-                        stroke="url(#gradient)"
-                        strokeWidth="8"
-                        fill="none"
-                        strokeDasharray={`${2 * Math.PI * 40 * 0.8} ${2 * Math.PI * 40}`}
-                        strokeLinecap="round"
-                      />
-                      <defs>
-                        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                          <stop offset="0%" stopColor="#4f46e5" />
-                          <stop offset="100%" stopColor="#9333ea" />
-                        </linearGradient>
-                      </defs>
-                    </svg>
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <span className="text-2xl font-bold text-gray-900">80%</span>
-                    </div>
+                  <div className="rounded-xl bg-gray-50 p-4">
+                    <p className="text-sm text-gray-600">Track your business performance in the best way possible.</p>
                   </div>
                 </div>
               </div>
 
               {/* Floating AI Integrated Badge */}
-              <div className="absolute -right-4 top-1/2 transform -translate-y-1/2 bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-4 py-2 rounded-full shadow-lg flex items-center gap-2">
+              <div className="absolute -right-4 top-1/2 transform -translate-y-1/2 bg-indigo-600 text-white px-4 py-2 rounded-full shadow-lg flex items-center gap-2">
                 <Zap className="w-4 h-4 fill-white" />
                 <span className="text-sm font-semibold">AI Integrated</span>
               </div>
@@ -159,21 +113,10 @@ export default function Hero() {
             </div>
 
             {/* Floating Payment Icon */}
-            <div className="hidden lg:block absolute -bottom-8 -right-8 w-20 h-20 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-full shadow-xl flex items-center justify-center">
+            <div className="hidden lg:flex absolute -bottom-8 -right-8 w-20 h-20 bg-indigo-600 rounded-full shadow-xl items-center justify-center">
               <ShoppingCart className="w-10 h-10 text-white" />
             </div>
           </div>
-        </div>
-      </div>
-
-      {/* Trusted by Companies */}
-      <div className="container mx-auto px-4 py-12 border-t border-gray-100">
-        <p className="text-center text-sm text-gray-500 mb-8">Trusted by top companies</p>
-        <div className="flex flex-wrap items-center justify-center gap-12 opacity-40">
-          <div className="text-2xl font-bold text-gray-400">loom</div>
-          <div className="text-2xl font-bold text-gray-400">mailchimp</div>
-          <div className="text-2xl font-bold text-gray-400">Notion</div>
-          <div className="text-2xl font-bold text-gray-400">stripe</div>
         </div>
       </div>
     </section>
